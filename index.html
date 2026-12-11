@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -22,19 +21,31 @@
 <img src="./image/background.png" alt="">
 <!-- HEADER -->
 
-<header>
 
-    <h1>CATALOG.</h1>
+<header class="site-header">
+    <h1>CATALOG STORE</h1>
 
-    <nav aria-label="Main navigation">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#products">Products</a>
-        <a href="https://t.me/Catalog35">Support</a>
-    </nav>
+    <div class="menu-container"> 
+        <button
+            id="menuToggle"
+            class="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mainMenu"
+        >
+            MENU <span aria-hidden="true">☰</span>
+        </button>
 
+        <nav id="mainMenu" class="dropdown-menu" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="products.html">Products</a>
+            <a href="https://t.me/Catalog35" target="_blank" rel="noopener noreferrer">Support</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </div>
 </header>
+
 
 
 <main>
@@ -59,7 +70,7 @@
         </p>
 
         <div class="hero-buttons">
-            <a href="#products">Browse Products</a>
+            <a href="products.html">Browse Products</a>
         </div>
 
     </section>
@@ -102,177 +113,6 @@
 
     </section>
 
-
-    <!-- PRODUCTS -->
-
-    <section id="products">
-
-        <h2>// FEATURED PRODUCTS</h2>
-
-        <p>Explore our digital marketplace.</p>
-
-<p id="productCount">Showing all products</p>
-
-<div id="pagination" class="pagination"></div>
-    <input
-        type="text"
-        id="productSearch"
-        placeholder="Search products..."
-        aria-label="Search products"
-    >
-
-    <select id="categoryFilter" aria-label="Filter products by category">
-        <option value="all">All Categories</option>
-        <option value="hosting">Hosting</option>
-        <option value="vpn">VPN</option>
-        <option value="servers">Servers</option>
-        <option value="website">Website Services</option>
-    </select>
-
-<select id="priceSort" aria-label="Sort products by price">
-    <option value="default">Default Order</option>
-    <option value="low-high">Price: Low to High</option>
-    <option value="high-low">Price: High to Low</option>
-</select>
-</div>
-
-        <div class="product-table-wrapper">
-
-            <table>
-
-                <caption>CATALOG Digital Products</caption>
-
-                <thead>
-                    <tr>
-                        <th>Product</th>
-                        <th>Category</th>
-                        <th>Description</th>
-                        <th>Price</th>
-                        <th>Order</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-
-                    <tr data-image="./image/hosting.jpg">
-                        <td>BOX TO BOX ALL DOMAIN WITH COOKIES HOSTING</td>
-                        <td>Hosting</td>
-                        <td>30 DAYS SUBSCRIBTION WITH WARRANTY,SECURED WITH ANTI BOT AND HOSTING WITH ANTI RED CPANEL.</td>
-                        <td>$100.00</td>
-                        <td>
-                            <button class="view-details">View Details</button>
-                        </td>
-                    </tr>
-
-                    <tr
-    data-image="./image/alldomain.png"
-    data-image2="./image/alldomain2.jpg"
->
-                        <td>BOX TO BOX ALL DOMAIN WITH LIVE PANEL</td>
-                        <td>Hosting</td>
-                        <td>30 DAYS SUBSCRIBTION WITH WARRANTY,SECURED WITH ANTI BOT AND HOSTING WITH ANTI RED CPANEL.</td>
-                        <td>$80.00</td>
-                        <td>
-                            <button class="view-details">View Details</button>
-                        </td>
-                    </tr>
-
-                    <tr data-image="./image/hosting.jpg">
-                        <td>BOX TO BOX GMAIL ONLY WITH COOKIES HOSTING</td>
-                        <td>Hosting</td>
-                        <td>30 DAYS SUBSCRIBTION WITH WARRANTY,SECURED WITH ANTI BOT AND HOSTING WITH ANTI RED CPANEL.</td>
-                        <td>$65.00</td>
-                        <td>
-                            <button class="view-details">View Details</button>
-                        </td>
-                    </tr>
-
-                    <tr data-image="./image/hosting.jpg">
-                        <td>BOX TO BOX GMAIL ONLY WITH LIVE PANEL </td>
-                        <td>Hosting</td>
-                        <td>30 DAYS SUBSCRIBTION WITH WARRANTY,SECURED WITH ANTI BOT AND HOSTING WITH ANTI RED CPANEL.</td>
-                        <td>$50.00</td>
-                        <td>
-                            <button class="view-details">View Details</button>
-                        </td>
-                    </tr>
-
-                    <tr data-image="./image/hosting.jpg">
-                        <td>RMM HOSTING</td>
-                        <td>Hosting</td>
-                        <td>30 DAYS SUBSCRIBTION WITH WARRANTY,SECURED.</td>
-                        <td>$220.00</td>
-                        <td>
-                            <button class="view-details">View Details</button>
-                        </td>
-                    </tr>
-
-                    <tr data-image="./image/hosting.jpg">
-                        <td>ANTI RED CPANEL</td>
-                        <td>Hosting</td>
-                        <td>30 DAYS VALID</td>
-                        <td>$40.00</td>
-                        <td>
-                            <button class="view-details">View Details</button>
-                        </td>
-                    </tr>
-
-                    <tr data-image="./image/hosting.jpg">
-                        <td>HACKED CPANEL</td>
-                        <td>Hosting</td>
-                        <td>24 HOURS WARRANTY</td>
-                        <td>$20.00</td>
-                        <td>
-                            <button class="view-details">View Details</button>
-                        </td>
-                    </tr>
-
-                    <tr data-image="./image/hosting.jpg">
-                        <td>HACKED CPANEL</td>
-                        <td>Hosting</td>
-                        <td>24 HOURS WARRANTY</td>
-                        <td>$20.00</td>
-                        <td>
-                            <button class="view-details">View Details</button>
-                        </td>
-                    </tr>
-
-                    <tr data-image="./image/hosting.jpg">
-                        <td>RDP</td>
-                        <td>ADMIN LOGIN</td>
-                        <td>30 DAYS SUBSCRIBTION WITH WARRANTY,SECURED.</td>
-                        <td>$35.00</td>
-                        <td>
-                            <button class="view-details">View Details</button>
-                        </td>
-                    </tr>
-
-                    <tr data-image="./image/hosting.jpg">
-                        <td> PIA VPN</td>
-                        <td>SERVER</td>
-                        <td>7 DAYS WARRANTY</td>
-                        <td>$10.00</td>
-                        <td>
-                            <button class="view-details">View Details</button>
-                        </td>
-                    </tr>
-
-                    <tr data-image="./image/hosting.jpg">
-                        <td>EXPRESS VPN</td>
-                        <td>SERVER</td>
-                        <td>7 DAYS WARRANTY</td>
-                        <td>$10.00</td>
-                        <td>
-                            <button class="view-details">View Details</button>
-                        </td>
-                    </tr>
-                </tbody>
-
-            </table>
-
-        </div>
-
-    </section>
 
 
     <!-- WHY CATALOG -->
@@ -344,7 +184,7 @@
     <nav aria-label="Footer navigation">
         <a href="#home">Home</a>
         <a href="#about">About</a>
-        <a href="#products">Products</a>
+        <a href="products.html">Products</a>
         <a href="https://t.me/Catalog35">Support</a>
         <a href="#privacy">Privacy</a>
         <a href="#terms">Terms</a>
@@ -370,29 +210,7 @@
 
 </footer>
 
-<!-- PRODUCT DETAILS POPUP -->
-<div id="productModal" class="product-modal">
 
-    <div class="product-modal-content">
-
-        <button id="closeModal" class="close-modal">&times;</button>
-
-        <h2 id="modalTitle">Product Name</h2>
-
-<div class="modal-image-gallery">
-    <img id="modalImage" src="" alt="Product image 1">
-    <img id="modalImage2" src="" alt="Product image 2">
-</div>
->
-
-        <p id="modalCategory">Category</p>
-
-        <p id="modalDescription">Product description will appear here.</p>
-
-        <h3 id="modalPrice">$0.00</h3>
-
-
-    </div>
 <!-- FULL IMAGE VIEWER -->
 <div id="imageViewer" class="image-viewer">
     <button id="closeImageViewer" class="close-image-viewer">&times;</button>
